@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | 馬場 成樹</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+
+<body>
+
+    <!-- ヘッダー -->
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="#home" class="logo">Portfolio</a>
+
+            <button type="button" class="menu-toggle"
+                    aria-label="メニューを開く"
+                    aria-expanded="false"
+                    aria-controls="navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="navigation" class="navigation">
+                <ul>
+                    <li><a href="#home">Home<span>トップ</span></a></li>
+                    <li><a href="#about">About<span>自己紹介</span></a></li>
+                    <li><a href="#skills">Skills<span>スキル</span></a></li>
+                    <li><a href="#certifications">Certifications<span>資格</span></a></li>
+                    <li><a href="#works">Works<span>作品</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main>
+
+    <!-- トップ画面 -->
+    <section id="home" class="hero">
+        <div class="container hero-inner">
+
+            <div class="hero-content">
+                <p class="hero-role">Software Engineer</p>
+
+                <h1>馬場 成樹</h1>
+                <p class="hero-name-en">Seiju Baba</p>
+
+                <p class="hero-message">
+                    アイディアを形にする。<br>
+                    日進月歩。
+                </p>
+
+                <div class="hero-links">
+                    <a href="https://github.com/s-baba-Dev"
+                    class="button button-primary"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                    <a href="https://note.com/doododo7110"
+                    class="button button-secondary"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                        note
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="profile-placeholder">
+                    プロフィール画像
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 自己紹介 -->
+    <section id="about" class="section">
+        <div class="container">
+
+            <!-- セクション見出し -->
+            <div class="section-heading">
+                <h2>About Me</h2>
+                <p>自己紹介</p>
+            </div>
+
+            <!-- プロフィールカード -->
+            <div class="card about-card">
+
+                <!-- 自己紹介文 -->
+                <div class="about-description">
+                    <p>
+                        これまで主にC言語を使用した業務系システムの
+                        開発に携わってきました。
+                    </p>
+                    <p>
+                        現在はITエンジニアとしての経験を活かしながら、
+                        個人開発や技術学習に取り組んでいます。
+                        生成AIを活用し、自分のアイディアを形にしていく
+                        ことに興味があります。
+                    </p>
+                </div>
+
+                <!-- プロフィール情報 -->
+                <dl class="profile-list">
+                    <div class="profile-item">
+                        <dt>氏名</dt>
+                        <dd>馬場 成樹</dd>
+                    </div>
+
+                    <div class="profile-item">
+                        <dt>年齢</dt>
+                        <dd>28歳</dd>
+                    </div>
+
+                    <div class="profile-item">
+                        <dt>最終学歴</dt>
+                        <dd>専門学校・情報システム科卒業</dd>
+                    </div>
+                </dl>
+
+                <!-- 趣味・興味 -->
+                <div class="interests">
+                    <h3>趣味・興味</h3>
+
+                    <ul class="tag-list">
+                        <li>個人開発</li>
+                        <li>生成AI</li>
+                        <li>プログラミング</li>
+                        <li>資格学習</li>
+                        <li>猫</li>
+                        <li>競馬</li>
+                        <li>技術記事の投稿</li>
+                        <li>ダイエット</li>
+                        <li>料理</li>
+                        <li>睡眠</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 技術スキル -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+
+            <!-- セクション見出し -->
+            <div class="section-heading">
+                <h2>Skills</h2>
+                <p>技術スキル</p>
+            </div>
+
+            <p class="section-description">
+                これまでに使用した技術を、現在の習熟度と使用経験に分けて紹介します。
+            </p>
+
+            <!-- スキルカード一覧 -->
+            <div class="skills-grid">
+
+                <!-- プログラミング言語 -->
+                <div class="card skill-card">
+                    <h3>プログラミング言語</h3>
+
+                    <table class="skill-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">技術名</th>
+                                <th scope="col">習熟度</th>
+                                <th scope="col">使用経験</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>C</td>
+                                <td>
+                                    <span class="skill-level level-2"
+                                        role="img" aria-label="基礎">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>実務</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- データベース -->
+                <div class="card skill-card">
+                    <h3>データベース</h3>
+                    <p>準備中</p>
+                </div>
+
+                <!-- フレームワーク -->
+                <div class="card skill-card">
+                    <h3>フレームワーク</h3>
+                    <p>準備中</p>
+                </div>
+
+                <!-- OS・ツール -->
+                <div class="card skill-card">
+                    <h3>OS・ツール</h3>
+                    <p>準備中</p>
+                </div>
+
+            </div>
+
+            <!-- 習熟度の凡例 -->
+            <div class="skill-legend">
+
+                <div class="legend-item">
+                    <span class="skill-level level-1" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span>入門</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="skill-level level-2" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span>基礎</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="skill-level level-3" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span>応用</span>
+                </div>
+
+            </div>
+
+            <p class="skill-note">
+                ※ 習熟度は自己評価に基づきます。
+            </p>
+
+        </div>
+    </section>
+
+    <!-- 取得資格 -->
+    <section id="certifications" class="section">
+        <div class="container">
+
+            <!-- セクション見出し -->
+            <div class="section-heading">
+                <h2>Certifications</h2>
+                <p>取得資格</p>
+            </div>
+
+            <!-- 取得済み資格一覧 -->
+            <div class="certifications-grid">
+
+                <!-- ITパスポート -->
+                <article class="card certification-card">
+                    <h3>ITパスポート試験</h3>
+                    <!-- 取得年月は確認後に追加 -->
+                </article>
+
+                <!-- 基本情報技術者 -->
+                <article class="card certification-card">
+                    <h3>基本情報技術者試験</h3>
+                    <time datetime="2024-09">2024年9月</time>
+                </article>
+
+                <!-- Java Silver -->
+                <article class="card certification-card">
+                    <h3>Oracle Certified Java Programmer, Silver SE 11</h3>
+                    <time datetime="2025-04">2025年4月</time>
+                </article>
+
+                <!-- Python -->
+                <article class="card certification-card">
+                    <h3>Python 3 エンジニア認定基礎試験</h3>
+                    <time datetime="2026-01">2026年1月</time>
+                </article>
+
+            </div>
+
+            <!-- 学習中の資格 -->
+            <div class="learning">
+
+                <div class="subsection-heading">
+                    <h3>Currently Learning</h3>
+                    <p>学習中の資格</p>
+                </div>
+
+                <div class="certifications-grid">
+
+                    <article class="card certification-card">
+                        <h4>応用情報技術者試験</h4>
+                        <span class="status status-learning">
+                            学習中
+                        </span>
+                    </article>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品紹介 -->
+    <section id="works" class="section section-alt">
+        <div class="container">
+
+            <!-- セクション見出し -->
+            <div class="section-heading">
+                <h2>Works</h2>
+                <p>作品紹介</p>
+            </div>
+
+            <p class="section-description">
+                個人開発した作品や、現在取り組んでいるプロジェクトを紹介します。
+            </p>
+
+            <!-- 作品カード一覧 -->
+            <div class="works-grid">
+
+                <!-- GIF生成ツール -->
+                <article class="card work-card">
+
+                    <div class="work-thumbnail">
+                        GIF生成ツール
+                    </div>
+
+                    <div class="work-content">
+                        <h3>GIF生成ツール</h3>
+
+                        <span class="status status-completed">
+                            完成
+                        </span>
+
+                        <p class="work-description">
+                            Pythonを使用した技術記事向けのGIF生成ツール。
+                        </p>
+
+                        <ul class="tag-list">
+                            <li>Python</li>
+                        </ul>
+
+                        <div class="work-links">
+                            <a href="https://note.com/doododo7110/n/nea18899545ed"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                関連記事
+                            </a>
+                        </div>
+                    </div>
+
+                </article>
+
+                <!-- Past Self Talk -->
+                <article class="card work-card">
+
+                    <div class="work-thumbnail">
+                        Past Self Talk
+                    </div>
+
+                    <div class="work-content">
+                        <h3>Past Self Talk</h3>
+
+                        <span class="status status-developing">
+                            開発中
+                        </span>
+
+                        <p class="work-description">
+                            過去の自分との対話を目指して開発している日記アプリ。
+                        </p>
+
+                        <ul class="tag-list">
+                            <li>Python</li>
+                            <li>FastAPI</li>
+                            <li>SQLAlchemy</li>
+                        </ul>
+                    </div>
+
+                </article>
+
+                <!-- 競馬予想AI -->
+                <article class="card work-card">
+
+                    <div class="work-thumbnail">
+                        競馬予想AI
+                    </div>
+
+                    <div class="work-content">
+                        <h3>競馬予想AI</h3>
+
+                        <span class="status status-planning">
+                            構想中
+                        </span>
+
+                        <p class="work-description">
+                            過去のレースデータを活用した予測モデルの開発を予定。
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container footer-inner">
+
+            <a href="#home" class="footer-logo">
+                Portfolio
+            </a>
+
+            <!-- 外部リンク -->
+            <div class="footer-links">
+                <a href="https://github.com/s-baba-Dev"
+                target="_blank"
+                rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://note.com/doododo7110"
+                target="_blank"
+                rel="noopener noreferrer">
+                    note
+                </a>
+            </div>
+
+            <!-- 著作権表示 -->
+            <p class="copyright">
+                &copy; 2026 Seiju Baba
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- トップへ戻る -->
+    <a href="#home" class="back-to-top"
+    aria-label="ページの先頭に戻る">
+        &uarr;
+    </a>
+
+</body>
+
+</html>
