@@ -1,0 +1,912 @@
+
+/* ========================================
+   共通設定
+======================================== */
+
+/* フォントの読み込み */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&display=swap');
+
+/* CSS変数 */
+:root {
+    --color-background: #FFFFFF;
+    --color-background-alt: #F2F9E7;
+    --color-primary: #84CC16;
+    --color-text: #24352A;
+    --color-text-sub: #526052;
+    --color-border: #DCE7D2;
+
+    --container-width: 1200px;
+    --header-height: 64px;
+
+    --card-radius: 12px;
+    --button-radius: 8px;
+
+    --font-family: "Noto Serif JP", serif;
+}
+
+/* リセット */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--header-height);
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+/* 見出し・段落 */
+h1,
+h2,
+h3,
+h4,
+p {
+    margin: 0;
+}
+
+/* リスト */
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* リンク */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 画像 */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* キーボード操作時のフォーカス */
+:focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 4px;
+}
+
+/* スクロールのアニメーションを減らす設定 */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+
+/* ========================================
+   共通レイアウト
+======================================== */
+
+/* コンテンツの表示範囲 */
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+/* セクション */
+.section {
+    padding: 80px 0;
+}
+
+/* セクションの補助背景色 */
+.section-alt {
+    background-color: var(--color-background-alt);
+}
+
+/* セクション見出し */
+.section-heading {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: var(--color-text-sub);
+}
+
+.section-heading::after {
+    content: "";
+    display: block;
+    width: 32px;
+    height: 3px;
+    margin: 12px auto 0;
+    background-color: var(--color-primary);
+    border-radius: 2px;
+}
+
+/* セクション説明文 */
+.section-description {
+    margin-bottom: 24px;
+    text-align: center;
+    color: var(--color-text-sub);
+}
+
+/* カード */
+.card {
+    padding: 16px;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--card-radius);
+}
+
+/* ボタン */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 24px;
+    border: 1px solid transparent;
+    border-radius: var(--button-radius);
+    font-weight: 600;
+}
+
+.social-link {
+    min-width: 48px;
+    transition: background-color 0.2s;
+}
+
+.social-link .logo-github {
+    width: 100px;
+}
+
+.social-link .logo-note {
+    width: 64px;
+}
+
+.social-link .logo-atcoder {
+    width: 48px;
+}
+
+.social-link:hover {
+    background-color: #e5f4d0;
+}
+
+/* タグ一覧 */
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag-list li {
+    padding: 4px 12px;
+    background-color: var(--color-background-alt);
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   ヘッダー
+======================================== */
+
+/* ヘッダー全体 */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+    z-index: 1000;
+}
+
+/* ヘッダー内のレイアウト */
+.header-inner {
+    max-width: var(--container-width);
+    height: var(--header-height);
+    margin: 0 auto;
+    padding: 0 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* サイトロゴ */
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ナビゲーション */
+.navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navigation a {
+    position: relative;
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ナビゲーションの日本語表記 */
+.navigation a span {
+    display: block;
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--color-text-sub);
+}
+
+/* メニューの下線 */
+.navigation a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-primary);
+    transform: scaleX(0);
+    transition: transform 0.2s ease;
+}
+
+.navigation a:hover::after,
+.navigation a:focus-visible::after {
+    transform: scaleX(1);
+}
+
+/* ハンバーガーメニュー */
+.menu-toggle {
+    display: none;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    margin: 4px 0;
+    background-color: var(--color-text);
+}
+
+/* 固定ヘッダーによるコンテンツの重なりを防止 */
+main {
+    padding-top: var(--header-height);
+}
+
+
+/* ========================================
+   トップ画面
+======================================== */
+
+/* トップ画面全体 */
+.hero {
+    padding: 48px 0;
+    background-color: var(--color-background-alt);
+}
+
+/* トップ画面のレイアウト */
+.hero-inner {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 24px;
+}
+
+/* テキスト領域 */
+.hero-content {
+    min-width: 0;
+}
+
+/* 肩書き */
+.hero-role {
+    margin-bottom: 12px;
+    color: var(--color-text-sub);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+
+/* 氏名 */
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+/* ローマ字表記 */
+.hero-name-en {
+    margin-top: 4px;
+    font-size: 20px;
+    color: var(--color-text-sub);
+}
+
+/* キャッチコピー */
+.hero-message {
+    margin: 0;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+/* GitHub・noteボタン */
+.hero-links {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    width: max-content;
+    margin-top: 24px;
+}
+
+.hero-links .social-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 4px;
+    width: 100%;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+}
+
+.hero-links .social-link img {
+    display: block;
+    height: 56px;
+    max-width: 100%;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.social-link span {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+/* プロフィール画像領域 */
+.hero-image {
+    width: 100%;
+    max-width: 240px;
+    aspect-ratio: 1 / 1;
+    justify-self: end;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+/* プロフィール画像追加時に適用 */
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.05);
+}
+
+/* ========================================
+   自己紹介
+======================================== */
+
+/* 自己紹介カード */
+.about-card {
+    padding: 24px;
+}
+
+/* 自己紹介文 */
+.about-description p + p {
+    margin-top: 12px;
+}
+
+/* プロフィール情報 */
+.profile-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+
+    margin: 20px 0;
+    padding: 16px 0;
+
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* プロフィール項目名 */
+.profile-item dt {
+    font-size: 14px;
+    color: var(--color-text-sub);
+}
+
+/* プロフィール項目の値 */
+.profile-item dd {
+    margin: 4px 0 0;
+    font-weight: 500;
+}
+
+/* 趣味・興味 */
+.interests h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+
+/* ========================================
+   技術スキル
+======================================== */
+
+/* スキルカード一覧 */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* カード見出し */
+.skill-card h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+/* スキル一覧表 */
+.skill-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+/* 表の見出し */
+.skill-table th {
+    padding: 8px;
+    background-color: var(--color-background-alt);
+    text-align: left;
+    font-weight: 600;
+}
+
+/* 表のデータ */
+.skill-table td {
+    padding: 8px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* 最終行の罫線を削除 */
+.skill-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* 習熟度の丸 */
+.skill-level {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.skill-level span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--color-border);
+}
+
+/* 入門：1つ点灯 */
+.level-1 span:nth-child(-n+1) {
+    background-color: var(--color-primary);
+}
+
+/* 基礎：2つ点灯 */
+.level-2 span:nth-child(-n+2) {
+    background-color: var(--color-primary);
+}
+
+/* 応用：3つ点灯 */
+.level-3 span:nth-child(-n+3) {
+    background-color: var(--color-primary);
+}
+
+/* 習熟度の凡例 */
+.skill-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+/* 自己評価に関する注釈 */
+.skill-note {
+    margin-top: 8px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--color-text-sub);
+}
+
+
+/* ========================================
+   取得資格・作品紹介の共通設定
+======================================== */
+
+/* 3列のカードレイアウト */
+.certifications-grid,
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* ステータス共通設定 */
+.status {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* 完成 */
+.status-completed {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+/* 開発中 */
+.status-developing {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+/* 構想中・学習中 */
+.status-planning,
+.status-learning {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+
+/* ========================================
+   取得資格
+======================================== */
+
+/* 資格カード */
+.certification-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    background-color: var(--color-background-alt);
+}
+
+.certification-card h3,
+.certification-card h4 {
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+/* 取得年月 */
+.certification-card time {
+    margin-top: auto;
+    font-size: 14px;
+    color: var(--color-text-sub);
+}
+
+/* 学習中の資格 */
+.learning {
+    margin-top: 32px;
+}
+
+/* 学習中の資格の見出し */
+.subsection-heading {
+    margin-bottom: 16px;
+}
+
+.subsection-heading h3 {
+    font-size: 20px;
+}
+
+.subsection-heading p {
+    font-size: 14px;
+    color: var(--color-text-sub);
+}
+
+
+/* ========================================
+   作品紹介
+======================================== */
+
+/* 作品カード */
+.work-card {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* クリック可能な作品カード */
+.work-card-link {
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.work-card-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* サムネイル */
+.work-thumbnail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 16 / 9;
+
+    background-color: #E5EEDC;
+    color: var(--color-text-sub);
+    font-size: 18px;
+}
+
+/* 作品内容 */
+.work-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    gap: 12px;
+    padding: 16px;
+}
+
+/* 作品タイトル */
+.work-content h3 {
+    font-size: 20px;
+    overflow-wrap: anywhere;
+}
+
+/* 作品の説明 */
+.work-description {
+    font-size: 14px;
+    color: var(--color-text-sub);
+}
+
+
+/* ========================================
+   フッター
+======================================== */
+
+/* フッター全体 */
+.footer {
+    padding: 32px 0;
+    background-color: var(--color-text);
+    color: var(--color-background);
+}
+
+/* フッター内のレイアウト */
+.footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+/* サイトロゴ */
+.footer-logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* 外部リンク */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.footer-links a:hover {
+    color: var(--color-primary);
+}
+
+/* キーボード操作時のフォーカス */
+.footer a:focus-visible {
+    outline-color: var(--color-primary);
+}
+
+/* 著作権表示 */
+.copyright {
+    width: 100%;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-text-sub);
+    text-align: center;
+    font-size: 12px;
+    color: var(--color-border);
+}
+
+
+/* ========================================
+   トップへ戻るボタン
+======================================== */
+
+.back-to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 900;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    border-radius: var(--button-radius);
+
+    font-size: 24px;
+    font-weight: 700;
+
+    transition: background-color 0.2s ease;
+}
+
+.back-to-top:hover {
+    background-color: #A3E635;
+}
+
+/* ==============================
+   レスポンシブ対応
+============================== */
+
+/* タブレット */
+@media screen and (max-width: 1024px) {
+
+    /* トップ画面 */
+    .hero-inner {
+        grid-template-columns: minmax(0, 1.4fr)
+                            minmax(0, 1fr)
+                            minmax(0, 0.8fr);
+        grid-template-areas: "content message image";
+        align-items: center;
+        gap: 16px;
+    }
+
+    .hero-content {
+        grid-area: content;
+        text-align: left;
+    }
+
+    .hero-message {
+        grid-area: message;
+        font-size: 20px;
+    }
+
+    .hero-image {
+        grid-area: image;
+        justify-self: center;
+        max-width: 180px;
+    }
+
+    .hero-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+        max-width: 320px;
+        gap: 4px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .social-link span {
+        font-size: 10px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 220px;
+        padding: 16px;
+        background-color: var(--color-background);
+        border: 1px solid var(--color-border);
+        border-radius: var(--card-radius);
+    }
+
+    .navigation ul {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .navigation.is-open {
+        display: block;
+    }
+
+    /* 共通セクション */
+    .section {
+        padding: 48px 0;
+    }
+
+    /* 取得資格・作品紹介 */
+    .certifications-grid,
+    .works-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* スマートフォン */
+@media screen and (max-width: 767px) {
+
+    /* トップ画面 */
+    .hero-inner {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "content"
+            "message"
+            "image";
+        justify-items: center;
+        gap: 24px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-name-en {
+        font-size: 16px;
+    }
+
+    .hero-image {
+        max-width: 160px;
+    }
+
+    .hero-links {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* カード一覧を1列に変更 */
+    .skills-grid,
+    .certifications-grid,
+    .works-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* コンテンツの左右余白 */
+    .container {
+        padding: 0 16px;
+    }
+
+}

@@ -53,32 +53,46 @@
                 <h1>馬場 成樹</h1>
                 <p class="hero-name-en">Seiju Baba</p>
 
-                <p class="hero-message">
-                    アイディアを形にする。<br>
-                    日進月歩。
-                </p>
-
                 <div class="hero-links">
                     <a href="https://github.com/s-baba-Dev"
-                    class="button button-primary"
+                    class="button social-link"
                     target="_blank"
-                    rel="noopener noreferrer">
-                        GitHub
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                    title="GitHub">
+                        <img class="logo-github" src="images/GitHub/GitHub_Lockup_Black_Clearspace.svg" alt="">
+                        <span>@s-baba-Dev</span>
                     </a>
 
                     <a href="https://note.com/doododo7110"
-                    class="button button-secondary"
+                    class="button social-link"
                     target="_blank"
-                    rel="noopener noreferrer">
-                        note
+                    rel="noopener noreferrer"
+                    aria-label="note"
+                    title="note">
+                        <img class="logo-note" src="images/note/square.svg" alt="">
+                        <span>@doododo7110</span>
+                    </a>
+
+                    <a href="https://atcoder.jp/users/SeijuB"
+                    class="button social-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="AtCoder"
+                    title="AtCoder">
+                        <img class="logo-atcoder" src="images/AtCoder/logo_transparent.png" alt="">
+                        <span>@SeijuB</span>
                     </a>
                 </div>
             </div>
 
+            <p class="hero-message">
+                日進月歩。<br>
+                アイディアを形にする。
+            </p>
+
             <div class="hero-image">
-                <div class="profile-placeholder">
-                    プロフィール画像
-                </div>
+                <img src="images/眠たげなフクロウの温かなバー.png" alt="馬場 成樹のプロフィール画像">
             </div>
 
         </div>
@@ -105,7 +119,7 @@
                     </p>
                     <p>
                         現在はITエンジニアとしての経験を活かしながら、
-                        個人開発や技術学習に取り組んでいます。
+                        個人開発や技術学習に取り組んでいます。<br>
                         生成AIを活用し、自分のアイディアを形にしていく
                         ことに興味があります。
                     </p>
@@ -138,12 +152,13 @@
                         <li>生成AI</li>
                         <li>プログラミング</li>
                         <li>資格学習</li>
-                        <li>猫</li>
-                        <li>競馬</li>
+                        <li>AtCoder</li>
                         <li>技術記事の投稿</li>
-                        <li>ダイエット</li>
+                        <li>競馬</li>
+                        <li>猫</li>
                         <li>料理</li>
                         <li>睡眠</li>
+                        <li>ダイエット</li>
                     </ul>
                 </div>
 
@@ -183,7 +198,79 @@
 
                         <tbody>
                             <tr>
-                                <td>C</td>
+                                <td>C言語</td>
+                                <td>
+                                    <span class="skill-level level-2"
+                                        role="img" aria-label="基礎">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>実務</td>
+                            </tr>
+                            <tr>
+                                <td>Java</td>
+                                <td>
+                                    <span class="skill-level level-2"
+                                        role="img" aria-label="基礎">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>研修</td>
+                            </tr>
+                            <tr>
+                                <td>Python</td>
+                                <td>
+                                    <span class="skill-level level-2"
+                                        role="img" aria-label="基礎">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>個人開発</td>
+                            </tr>
+                            <tr>
+                                <td>HTML</td>
+                                <td>
+                                    <span class="skill-level level-2"
+                                        role="img" aria-label="基礎">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>個人開発</td>
+                            </tr>
+                            <tr>
+                                <td>CSS</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>個人開発</td>
+                            </tr>
+                            <tr>
+                                <td>JavaScript</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>個人開発</td>
+                            </tr>
+                            <tr>
+                                <td>SQL</td>
                                 <td>
                                     <span class="skill-level level-2"
                                         role="img" aria-label="基礎">
@@ -201,19 +288,208 @@
                 <!-- データベース -->
                 <div class="card skill-card">
                     <h3>データベース</h3>
-                    <p>準備中</p>
+                    <table class="skill-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">データベース名</th>
+                                <th scope="col">習熟度</th>
+                                <th scope="col">使用経験</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Oracle Database</td>
+                                <td>
+                                    <span class="skill-level level-2"
+                                        role="img" aria-label="基礎">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>実務</td>
+                            </tr>
+                            <tr>
+                                <td>MariaDB</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>研修</td>
+                            </tr>
+                            <tr>
+                                <td>PostgreSQL</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>実務</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
 
                 <!-- フレームワーク -->
                 <div class="card skill-card">
-                    <h3>フレームワーク</h3>
-                    <p>準備中</p>
+                    <h3>フレームワーク・ライブラリ</h3>
+                    <table class="skill-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Framework・Library</th>
+                                <th scope="col">習熟度</th>
+                                <th scope="col">使用経験</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Spring Boot</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>研修</td>
+                            </tr>
+                            <tr>
+                                <td>Thymeleaf</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>研修</td>
+                            </tr>
+                            <tr>
+                                <td>MyBatis</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>研修</td>
+                            </tr>
+                            <tr>
+                                <td>JUnit</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>研修</td>
+                            </tr>
+                            <tr>
+                                <td>FastAPI</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>個人開発</td>
+                            </tr>
+                            <tr>
+                                <td>SQLAlchemy</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>個人開発</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
 
                 <!-- OS・ツール -->
                 <div class="card skill-card">
                     <h3>OS・ツール</h3>
-                    <p>準備中</p>
+                    <table class="skill-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">OS・ツール</th>
+                                <th scope="col">習熟度</th>
+                                <th scope="col">使用経験</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Linux</td>
+                                <td>
+                                    <span class="skill-level level-2"
+                                        role="img" aria-label="基礎">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>実務</td>
+                            </tr>
+                            <tr>
+                                <td>Git</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>研修・個人開発</td>
+                            </tr>
+                            <tr>
+                                <td>GitHub</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>個人開発</td>
+                            </tr>
+                            <tr>
+                                <td>VS Code</td>
+                                <td>
+                                    <span class="skill-level level-1"
+                                        role="img" aria-label="入門">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </span>
+                                </td>
+                                <td>個人開発</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
 
             </div>
@@ -273,7 +549,7 @@
                 <!-- ITパスポート -->
                 <article class="card certification-card">
                     <h3>ITパスポート試験</h3>
-                    <!-- 取得年月は確認後に追加 -->
+                    <time datetime="2018-12">2018年12月</time>
                 </article>
 
                 <!-- 基本情報技術者 -->
@@ -313,6 +589,20 @@
                         </span>
                     </article>
 
+                    <article class="card certification-card">
+                        <h4>Python 3 エンジニア認定実践試験</h4>
+                        <span class="status status-learning">
+                            学習予定
+                        </span>
+                    </article>
+
+                    <article class="card certification-card">
+                        <h4>AWS Certified Solutions Architect – Associate</h4>
+                        <span class="status status-learning">
+                            学習予定
+                        </span>
+                    </article>
+
                 </div>
 
             </div>
@@ -337,7 +627,10 @@
             <div class="works-grid">
 
                 <!-- GIF生成ツール -->
-                <article class="card work-card">
+                <a class="card work-card work-card-link"
+                href="https://note.com/doododo7110/n/nea18899545ed"
+                target="_blank"
+                rel="noopener noreferrer">
 
                     <div class="work-thumbnail">
                         GIF生成ツール
@@ -358,19 +651,13 @@
                             <li>Python</li>
                         </ul>
 
-                        <div class="work-links">
-                            <a href="https://note.com/doododo7110/n/nea18899545ed"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                                関連記事
-                            </a>
-                        </div>
                     </div>
-
-                </article>
+                </a>
 
                 <!-- Past Self Talk -->
-                <article class="card work-card">
+                <a class="card work-card work-card-link"
+                target="_blank"
+                rel="noopener noreferrer">
 
                     <div class="work-thumbnail">
                         Past Self Talk
@@ -394,10 +681,12 @@
                         </ul>
                     </div>
 
-                </article>
+                </a>
 
                 <!-- 競馬予想AI -->
-                <article class="card work-card">
+                <a class="card work-card work-card-link"
+                target="_blank"
+                rel="noopener noreferrer">
 
                     <div class="work-thumbnail">
                         競馬予想AI
@@ -415,7 +704,7 @@
                         </p>
                     </div>
 
-                </article>
+                </a>
 
             </div>
         </div>
